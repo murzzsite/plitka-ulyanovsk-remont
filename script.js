@@ -1,4 +1,4 @@
-const BOT_URL = 'https://t.me/trip_wire_super_bot?start=9416d3bfb51a';
+const BOT_URL = 'https://t.me/Vadimvolodin_bot';
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/RW3354LCDE';
 (() => {
   'use strict';
