@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/plitka-ulyanovsk-remont/sitemap.xml
+Sitemap: https://plitochnik73.ru/sitemap.xml
