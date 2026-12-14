@@ -1,0 +1,42 @@
+{
+  "siteName": "Плитка, Вадим Витальевич",
+  "siteUrl": "https://murzzsite.github.io/plitka-ulyanovsk-remont",
+  "lang": "ru",
+  "repo": "murzzsite/plitka-ulyanovsk-remont",
+  "ref": "RW3354LCDE",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о плитке, санузле и электрике от мастера из Ульяновска",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Вадим Витальевич",
+    "jobTitle": "мастер-плиточник",
+    "type": "Person"
+  },
+  "ctaTitle": "Нужна смета по этапам?",
+  "ctaText": "Опишите помещение: что за комната, какая площадь, новостройка или вторичка, какая плитка.",
+  "ctaButton": "Описать помещение",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html",
+    "/sanuzel.html",
+    "/plitka.html",
+    "/elektrika.html"
+  ],
+  "indexNowKey": "a787b35a75c3b87b5277d5470ca32105",
+  "previewSecret": "137b7c59819f6a1a",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
