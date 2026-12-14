@@ -3,14 +3,6 @@
   "updated": "2026-12-14",
   "awaiting": [
     {
-      "slug": "osnovanie-i-gidroizolyaciya-v-sanuzle",
-      "path": "articles/osnovanie-i-gidroizolyaciya-v-sanuzle.md",
-      "title": "Основание и гидроизоляция в санузле: что сделать до плитки",
-      "description": "Каким должно быть основание под плитку, где в санузле нужна защита от воды и что проверить у мастера до того, как плитка закроет пол и стены.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://plitochnik73.ru/blog/preview/3e5a8793dc1a/osnovanie-i-gidroizolyaciya-v-sanuzle/"
-    },
-    {
       "slug": "raskladka-plitki-pered-pokupkoy",
       "path": "articles/raskladka-plitki-pered-pokupkoy.md",
       "title": "Раскладка плитки до покупки: что она показывает",
@@ -28,5 +20,12 @@
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "osnovanie-i-gidroizolyaciya-v-sanuzle",
+      "title": "Основание и гидроизоляция в санузле: что сделать до плитки",
+      "url": "https://plitochnik73.ru/blog/osnovanie-i-gidroizolyaciya-v-sanuzle/",
+      "date": "2026-12-14"
+    }
+  ]
 }
