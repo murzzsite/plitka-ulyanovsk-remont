@@ -1,17 +1,13 @@
 {
   "site": "https://plitochnik73.ru",
   "updated": "2026-12-16",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "raskladka-plitki-pered-pokupkoy",
-      "path": "articles/raskladka-plitki-pered-pokupkoy.md",
       "title": "Раскладка плитки до покупки: что она показывает",
-      "description": "Почему плитку лучше покупать после замера и раскладки, что видно на плане до первого клея и какие вопросы задать мастеру. Ульяновск.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://plitochnik73.ru/blog/preview/d7be8165ca7b/raskladka-plitki-pered-pokupkoy/"
-    }
-  ],
-  "scheduled": [
+      "date": "2026-12-28"
+    },
     {
       "slug": "smeta-na-plitku-po-etapam",
       "title": "Смета на укладку плитки по этапам: что в ней проверить",
