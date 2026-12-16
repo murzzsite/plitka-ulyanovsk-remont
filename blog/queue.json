@@ -9,17 +9,15 @@
       "description": "Почему плитку лучше покупать после замера и раскладки, что видно на плане до первого клея и какие вопросы задать мастеру. Ульяновск.",
       "reading_time": "5 мин чтения",
       "preview_url": "https://plitochnik73.ru/blog/preview/d7be8165ca7b/raskladka-plitki-pered-pokupkoy/"
-    },
-    {
-      "slug": "smeta-na-plitku-po-etapam",
-      "path": "articles/smeta-na-plitku-po-etapam.md",
-      "title": "Смета на укладку плитки по этапам: что в ней проверить",
-      "description": "Что должно быть в смете на укладку плитки, почему цена за квадрат не показывает итог и как сравнить предложения мастеров без неприятных доплат.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://plitochnik73.ru/blog/preview/7741f28c8ca2/smeta-na-plitku-po-etapam/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "smeta-na-plitku-po-etapam",
+      "title": "Смета на укладку плитки по этапам: что в ней проверить",
+      "date": "2026-12-21"
+    }
+  ],
   "published": [
     {
       "slug": "osnovanie-i-gidroizolyaciya-v-sanuzle",
