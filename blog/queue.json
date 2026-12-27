@@ -1,17 +1,13 @@
 {
   "site": "https://plitochnik73.ru",
   "updated": "2026-12-27",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "foto-sanuzla-dlya-plitotchnika",
-      "path": "articles/foto-sanuzla-dlya-plitotchnika.md",
       "title": "Какие фото санузла отправить плиточнику перед замером",
-      "description": "Четыре кадра и короткое сообщение, с которых можно начать обсуждение укладки плитки. Пример для ванной с нишей и коробом.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://plitochnik73.ru/blog/preview/099b9bce35d7/foto-sanuzla-dlya-plitotchnika/"
-    }
-  ],
-  "scheduled": [
+      "date": "2027-01-04"
+    },
     {
       "slug": "raskladka-plitki-pered-pokupkoy",
       "title": "Раскладка плитки до покупки: что она показывает",
