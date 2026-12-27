@@ -4,7 +4,7 @@ description: "Четыре кадра и короткое сообщение, с
 slug: foto-sanuzla-dlya-plitotchnika
 h1: "Какие фото санузла отправить плиточнику перед замером"
 category: "Подготовка к ремонту"
-status: draft
+status: approved
 notified: true
 ---
 
