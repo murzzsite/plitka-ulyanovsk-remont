@@ -1,20 +1,21 @@
 {
   "site": "https://plitochnik73.ru",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "foto-sanuzla-dlya-plitotchnika",
       "title": "Какие фото санузла отправить плиточнику перед замером",
       "date": "2027-01-04"
-    },
-    {
-      "slug": "raskladka-plitki-pered-pokupkoy",
-      "title": "Раскладка плитки до покупки: что она показывает",
-      "date": "2026-12-28"
     }
   ],
   "published": [
+    {
+      "slug": "raskladka-plitki-pered-pokupkoy",
+      "title": "Раскладка плитки до покупки: что она показывает",
+      "url": "https://plitochnik73.ru/blog/raskladka-plitki-pered-pokupkoy/",
+      "date": "2026-12-28"
+    },
     {
       "slug": "smeta-na-plitku-po-etapam",
       "title": "Смета на укладку плитки по этапам: что в ней проверить",
