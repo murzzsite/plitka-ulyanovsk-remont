@@ -8,6 +8,7 @@ const ROOT = process.cwd();
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'blog.config.json'), 'utf8'));
 const SITE = CFG.siteUrl.replace(/\/+$/, '');
 const BASE = new URL(SITE).pathname.replace(/\/+$/, ''); // '' для своего домена, '/repo' для github.io
+const SOCIAL_IMAGE = CFG.socialImage ? new URL(CFG.socialImage, SITE + '/').href : '';
 const CADENCE = CFG.cadenceDays ?? 7;
 const HOME_LATEST = CFG.homeLatest ?? 3;
 
@@ -140,6 +141,7 @@ loadChrome();
 const theme = CFG.theme || {};
 
 function page({ title, description, canonical, robots, ogImage, ogType = 'website', body, jsonld = [], bodyClass = '' }) {
+  const shareImage = ogImage || SOCIAL_IMAGE;
   return `<!DOCTYPE html>
 <html lang="${CFG.lang || 'ru'}">
 <head>
@@ -154,7 +156,9 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${shareImage ? `<meta property="og:image" content="${esc(shareImage)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${esc(shareImage)}">` : ''}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} — блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
