@@ -224,6 +224,27 @@ function withChecklistSource(lead) {
   const say = (t, c) => { fm.textContent = t; fm.className = 'form__msg ' + (c || ''); };
   form && form.addEventListener('submit', async e => {
     e.preventDefault();
+    {
+      const fields = e.currentTarget.elements;
+      if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
+      const feedback = document.getElementById('formMsg');
+      const contactField = fields.contact;
+      const value = contactField.value.trim();
+      const digits = value.replace(/\D/g, '');
+      const phone = /^\+?[\d\s().–—-]+$/.test(value) && digits.length >= 8 && digits.length <= 15
+        && (!/^\+7/.test(value) || digits.length === 11);
+      const handle = /[\p{L}]/u.test(value) && value.length >= 3 && !/^(?:https?:\/\/)?t\.me\/?$/i.test(value);
+      if (!fields.name.value.trim()) {
+        feedback.textContent = 'Укажите, как к вам обращаться.';
+        fields.name.focus();
+        return;
+      }
+      if (!phone && !handle) {
+        feedback.textContent = 'Укажите ник в Telegram или полный номер телефона.';
+        contactField.focus();
+        return;
+      }
+    }
     const btn = form.querySelector('button[type="submit"]'), orig = btn.textContent;
     const payload = {}; new FormData(form).forEach((v, k) => { payload[k] = typeof v === 'string' ? v.trim() : v; });
     if (payload._gotcha) return;
@@ -232,12 +253,27 @@ function withChecklistSource(lead) {
     delete payload.consent;
     if (!payload.area) delete payload.area;
     btn.disabled = true; btn.textContent = 'Отправляем...'; say('');
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 15000);
     try {
-      const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)) });
+      const r = await fetch(LEAD_ENDPOINT, { signal: controller.signal, method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)) });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       say('Заявка отправлена. Вадим ответит вам в Telegram.', 'is-ok'); form.reset();
       try { if (window.ym && window.YM_ID) ym(window.YM_ID, 'reachGoal', 'lead'); } catch (e2) {}
-    } catch (err) { console.error(err); say('Не получилось отправить. Напишите напрямую: @plitkaSEM.', 'is-err'); }
-    finally { setTimeout(() => { btn.disabled = false; btn.textContent = orig; }, 2500); }
+    } catch {
+      const feedback = document.getElementById('formMsg');
+      feedback.textContent = 'Не удалось подтвердить отправку. ';
+      const link = document.createElement('a');
+      link.href = 'https://t.me/plitkaSEM';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = 'Написать в Telegram';
+      link.style.cssText = 'display:flex;align-items:center;width:fit-content;max-width:100%;min-height:44px;text-decoration:underline;text-underline-offset:3px';
+      feedback.append(link);
+      feedback.className = 'form__msg is-err';
+    } finally {
+      clearTimeout(timer);
+      btn.disabled = false; btn.textContent = orig;
+    }
   });
 })();
