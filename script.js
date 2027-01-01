@@ -258,6 +258,8 @@ function withChecklistSource(lead) {
     try {
       const r = await fetch(LEAD_ENDPOINT, { signal: controller.signal, method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)) });
       if (!r.ok) throw new Error('HTTP ' + r.status);
+      const receipt = await r.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
       say('Заявка отправлена. Вадим ответит вам в Telegram.', 'is-ok'); form.reset();
       try { if (window.ym && window.YM_ID) ym(window.YM_ID, 'reachGoal', 'lead'); } catch (e2) {}
     } catch {
