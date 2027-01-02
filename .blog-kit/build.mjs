@@ -158,7 +158,14 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:locale" content="ru_RU">
 ${shareImage ? `<meta property="og:image" content="${esc(shareImage)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${esc(shareImage)}">` : ''}
+<meta name="twitter:image" content="${esc(shareImage)}">` : ''}${shareImage === SITE + "/assets/og.png" ? `
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="План санузла с раскладкой плитки от центральной оси">
+<meta name="twitter:image:alt" content="План санузла с раскладкой плитки от центральной оси">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">` : ""}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} — блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
